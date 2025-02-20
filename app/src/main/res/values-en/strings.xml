@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">University Project 3</string>
+    <string name="next">Next</string>
+    <string name="enter_text">Enter text</string>
+    <string name="number_one">One</string>
+    <string name="number_two">Two</string>
+    <string name="number_three">Three</string>
+    <string name="number_four">Four</string>
+</resources>
