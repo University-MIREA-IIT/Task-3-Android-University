@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">University Project 3</string>
     <string name="next">Дальше</string>
+    <string name="back">Назад</string>
     <string name="enter_text">Введите текст</string>
     <string name="number_one">Один</string>
     <string name="number_two">Два</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">University Project 3</string>
     <string name="next">Next</string>
+    <string name="back">Back</string>
     <string name="enter_text">Enter text</string>
     <string name="number_one">One</string>
     <string name="number_two">Two</string>
