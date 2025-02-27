@@ -8,9 +8,9 @@ import java.io.Serializable;
 
 public class DataObj implements Serializable {
     private String text;
-    private AppCompatActivity last_activity;
+    private Class<?> last_activity;
 
-    public DataObj(String text, AppCompatActivity last_activity) {
+    public DataObj(String text, Class <?> last_activity) {
         this.text = text;
         this.last_activity = last_activity;
     }
@@ -19,7 +19,7 @@ public class DataObj implements Serializable {
         return text;
     }
 
-    public AppCompatActivity getLastActivity() {
+    public Class <?> getLastActivity() {
         return last_activity;
     }
 
@@ -27,7 +27,7 @@ public class DataObj implements Serializable {
         this.text = text;
     }
 
-    public void setLastActivity(AppCompatActivity last_activity) {
+    public void setLastActivity(Class <?> last_activity) {
         this.last_activity = last_activity;
     }
 }

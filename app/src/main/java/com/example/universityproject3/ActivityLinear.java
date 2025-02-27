@@ -38,14 +38,13 @@ public class ActivityLinear extends AppCompatActivity {
 
     public void goNextActivity(View view) {
         Intent intent = new Intent(this, ActivityRelative.class);
-        data.setLastActivity(this);
+        data.setLastActivity(ActivityLinear.class);
         intent.putExtra("data", data);
         startActivity(intent);
     }
 
     public void goPreviousActivity(View view) {
-        Intent intent = new Intent(this, data.getLastActivity().getClass());
-        data.setLastActivity(this);
+        Intent intent = new Intent(this, data.getLastActivity());
         intent.putExtra("data", data);
         startActivity(intent);
     }

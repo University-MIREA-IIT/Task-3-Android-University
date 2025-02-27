@@ -38,13 +38,13 @@ public class ActivityFrame extends AppCompatActivity {
 
     public void goNextActivity(View view) {
         Intent intent = new Intent(this, MainActivity.class);
-        data.setLastActivity(this);
+        data.setLastActivity(ActivityFrame.class);
+        intent.putExtra("data", data);
         startActivity(intent);
     }
 
     public void goPreviousActivity(View view) {
-        Intent intent = new Intent(this, data.getLastActivity().getClass());
-        data.setLastActivity(this);
+        Intent intent = new Intent(this, data.getLastActivity());
         intent.putExtra("data", data);
         startActivity(intent);
     }

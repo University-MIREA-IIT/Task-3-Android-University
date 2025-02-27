@@ -33,16 +33,32 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+
+        DataObj _data = (DataObj) getIntent().getSerializableExtra("data");
+
+        Button backButton = findViewById(R.id.backButton);
+        backButton.setVisibility(View.INVISIBLE);
+        if (_data != null) {
+            data = _data;
+            if (data.getLastActivity() != null) {
+                backButton.setVisibility(View.VISIBLE);
+            }
+        }
+    }
+
     public void goNextActivity(View view) throws IllegalAccessException, InstantiationException {
         Intent intent = new Intent(this, ActivityLinear.class);
-        data.setLastActivity(MainActivity.class.newInstance());
+        data.setLastActivity(MainActivity.class);
         intent.putExtra("data", data);
         startActivity(intent);
     }
 
     public void goPreviousActivity(View view) {
-        Intent intent = new Intent(this, ActivityLinear.class);
-        data.setLastActivity(this);
+        Intent intent = new Intent(this, data.getLastActivity());
+        data.setLastActivity(MainActivity.class);
         intent.putExtra("data", data);
         startActivity(intent);
     }
